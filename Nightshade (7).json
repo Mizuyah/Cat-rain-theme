@@ -1,0 +1,294 @@
+{
+  "name": "Rain",
+  "description": "Minimal theme made for rain",
+  "authors": [
+    {
+      "name": "LampDelivery",
+      "id": "650805815623680030"
+    }
+  ],
+  "semanticColors": {
+    "HEADER_PRIMARY": [
+      "#E9D9FF"
+    ],
+    "HEADER_SECONDARY": [
+      "#E9D9FF"
+    ],
+    "TEXT_NORMAL": [
+      "#E9D9FF"
+    ],
+    "TEXT_MUTED": [
+      "#E9D9FF"
+    ],
+    "MOBILE_TEXT_HEADING_PRIMARY": [
+      "#dadcde"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#E9D9FF"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#4B0611"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#E9D9FF"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#4B0611"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#111111"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#111111"
+    ],
+    "BACKGROUND_SURFACE_HIGH": [
+      "#141414"
+    ],
+    "CARD_BACKGROUND_DEFAULT": [
+      "#1e1e1e"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#111111"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#4B0611"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#111111"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#4B0611"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#111111"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#111111"
+    ],
+    "BACKGROUND_MESSAGE_HOVER": [
+      "#212121"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#212121"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#212121"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#212121"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#141414"
+    ],
+    "SCROLLBAR_THIN_THUMB": [
+      "#212121"
+    ],
+    "SCROLLBAR_THIN_TRACK": [
+      "transparent"
+    ],
+    "SCROLLBAR_AUTO_THUMB": [
+      "#4e67ad"
+    ],
+    "SCROLLBAR_AUTO_TRACK": [
+      "#4e67ad"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#111111"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#E9D9FF"
+    ],
+    "TEXT_LINK": [
+      "#4B0611"
+    ],
+    "TEXT_DANGER": [
+      "#7e8ecc"
+    ],
+    "KEYBOARD": [
+      "#111111"
+    ],
+    "BG_BACKDROP": [
+      "#000000B2"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_BACKGROUND": [
+      "#111111"
+    ],
+    "CHANNEL_ICON": [
+      "#E9D9FF"
+    ],
+    "CHAT_BACKGROUND": [
+      "#4B0611"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#111111"
+    ],
+    "BACKGROUND_BRAND": [
+      "#4B0611"
+    ],
+    "MENTION_FOREGROUND": [
+      "#4B0611"
+    ],
+    "REDESIGN_CHANNEL_CATEGORY_NAME_TEXT": [
+      "#E9D9FF"
+    ],
+    "ANDROID_NAVIGATION_SCRIM_BACKGROUND": [
+      "#4B0611"
+    ],
+    "BG_BASE_PRIMARY": [
+      "#4B0611"
+    ],
+    "HOME_BACKGROUND": [
+      "#4B0611"
+    ],
+    "STATUS_DANGER_TEXT": [
+      "#4B0611"
+    ],
+    "BACKGROUND_SURFACE_RAISED": [
+      "#111111"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#111111"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#111111"
+    ],
+    "BG_SURFACE_OVERLAY": [
+      "#111111"
+    ],
+    "BG_SURFACE_OVERLAY_TMP": [
+      "#111111"
+    ],
+    "BG_SURFACE_RAISED": [
+      "#111111"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#111111"
+    ],
+    "EMBED_BACKGROUND": [
+      "#111111"
+    ],
+    "INPUT_BACKGROUND_DEFAULT": [
+      "#111111"
+    ],
+    "PANEL_BG": [
+      "#111111"
+    ],
+    "POLLS_NORMAL_FILL_HOVER": [
+      "#111111"
+    ],
+    "POLLS_NORMAL_IMAGE_BACKGROUND": [
+      "#111111"
+    ],
+    "REDESIGN_ACTIVITY_CARD_BACKGROUND": [
+      "#111111"
+    ],
+    "REDESIGN_ACTIVITY_CARD_BACKGROUND_PRESSED": [
+      "#111111"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_ALT_BACKGROUND": [
+      "#111111"
+    ],
+    "REDESIGN_BUTTON_TERTIARY_BACKGROUND": [
+      "#111111"
+    ],
+    "REDESIGN_CHAT_INPUT_BACKGROUND": [
+      "#111111"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#E9D9FF"
+    ],
+    "INTERACTIVE_TEXT_DEFAULT": [
+      "#E9D9FF"
+    ],
+    "REDESIGN_CHANNEL_NAME_TEXT": [
+      "#E9D9FF"
+    ],
+    "TEXT_DEFAULT": [
+      "#E9D9FF"
+    ],
+    "TEXT_PRIMARY": [
+      "#E9D9FF"
+    ],
+    "TEXT_STRONG": [
+      "#E9D9FF"
+    ]
+  },
+  "rawColors": {
+    "PRIMARY_500": "#4B0611",
+    "PRIMARY_100": "#E9D9FF",
+    "PRIMARY_200": "#E9D9FF",
+    "PRIMARY_300": "#4B0611",
+    "PRIMARY_360": "#4B0611",
+    "PRIMARY_400": "#E9D9FF",
+    "PRIMARY_600": "#4B0611",
+    "PRIMARY_630": "#111111",
+    "PRIMARY_660": "#111111",
+    "PRIMARY_700": "#111111",
+    "PRIMARY_800": "#141414",
+    "BLACK_500": "#000000B2",
+    "BRAND_260": "#4B0611",
+    "BRAND_360": "#4B0611",
+    "BRAND_500": "#4B0611",
+    "BRAND_560": "#E9D9FF",
+    "YELLOW_300": "#4e67ad",
+    "GREEN_600": "#4e67ad",
+    "RED_400": "#7e8ecc",
+    "WHITE_500": "#E9D9FF",
+    "GREEN_360": "#605d91",
+    "PLUM_23": "#212121",
+    "PLUM_20": "#4B0611",
+    "PLUM_18": "#111111",
+    "PLUM_17": "#4B0611",
+    "PLUM_16": "#111111",
+    "PLUM_13": "#E9D9FF",
+    "PLUM_10": "#E9D9FF",
+    "PLUM_3": "#4B0611",
+    "PLUM_9": "#E9D9FF",
+    "BRAND_200": "#4B0611",
+    "BRAND_300": "#4B0611",
+    "BRAND_330": "#4B0611",
+    "BRAND_345": "#4B0611",
+    "BRAND_400": "#4B0611",
+    "BRAND_430": "#4B0611",
+    "BRAND_460": "#4B0611",
+    "BRAND_530": "#4B0611",
+    "BRAND_600": "#4B0611",
+    "BRAND_630": "#4B0611",
+    "BRAND_660": "#4B0611",
+    "BRAND_700": "#4B0611",
+    "PLUM_15": "#4B0611",
+    "PRIMARY_530": "#4B0611",
+    "PLUM_11": "#E9D9FF",
+    "PRIMARY_730": "#E9D9FF",
+    "ROLE_DEFAULT": "#E9D9FF",
+    "WHITE_630": "#E9D9FF",
+    "PLUM_24": "#4B0611",
+    "PLUM_25": "#4B0611",
+    "PRIMARY_DARK_700": "#4B0611",
+    "PRIMARY_DARK_800": "#4B0611",
+    "PLUM_19": "#111111",
+    "PLUM_21": "#111111",
+    "PLUM_22": "#111111",
+    "PRIMARY_460": "#111111",
+    "PRIMARY_DARK_600": "#111111",
+    "PRIMARY_DARK_630": "#111111",
+    "PRIMARY_DARK_660": "#111111",
+    "BRAND_730": "#E9D9FF",
+    "PLUM_1": "#E9D9FF",
+    "PLUM_4": "#E9D9FF",
+    "PLUM_6": "#E9D9FF",
+    "PRIMARY_330": "#E9D9FF",
+    "PRIMARY_DARK_200": "#E9D9FF"
+  },
+  "plus": {
+    "version": "0",
+    "iconpack": "rosiecord-plumpy"
+  },
+  "background": {
+    "url": "https://raw.githubusercontent.com/Mizuyah/Rain-theme/main/background.jpg",
+    "alpha": 0.6,
+    "size": "cover",
+    "position": "center"
+  },
+  "spec": 2
+}
